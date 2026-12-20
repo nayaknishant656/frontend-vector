@@ -95,41 +95,6 @@ const NodeRegistry = {
             }
         ]
     },
-    input: {
-        id: 'input',
-        type: 'input',
-        selected: false,
-        title: "Input",
-        nodeComponent: 'InputNode',
-        description: 'Input node for accepting user data',
-        defaultData: {
-            inputName: 'input_1',
-            inputType: 'Text',
-            label: 'Input'
-        },
-        handles: {
-            source: {
-                position: 'Right',
-                id: '{id}-value'
-            }
-        },
-        fields: [
-            {
-                type: "text",
-                name: "inputName",
-                label: "Name",
-                defaultValue: "input_1",
-                placeholder: "Enter input name"
-            },
-            {
-                type: "select",
-                name: "inputType",
-                label: "Type",
-                defaultValue: "Text",
-                options: ["Text", "File"]
-            }
-        ]
-    },
     output: {
         id: 'outputT',
         type: 'outputT',
